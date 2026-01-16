@@ -1,0 +1,24 @@
+[project]
+name = "consoletodo"
+version = "0.1.0"
+description = "A console-based todo application"
+authors = [
+    { name = "Developer", email = "dev@example.com" }
+]
+dependencies = []
+readme = "README.md"
+requires-python = ">=3.13"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "flake8>=5.0",
+    "black>=23.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
